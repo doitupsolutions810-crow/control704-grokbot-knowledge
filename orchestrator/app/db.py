@@ -18,7 +18,7 @@ def _db_path() -> Path:
     if url.startswith("sqlite:///"):
         path = Path(url.replace("sqlite:///", "", 1))
     else:
-        path = Path("./data/grokbot.db")
+        path = Path("./data/avrone-agent-network.db")
     if not path.is_absolute():
         # Resolve relative to project root (parent of app/)
         root = Path(__file__).resolve().parent.parent
