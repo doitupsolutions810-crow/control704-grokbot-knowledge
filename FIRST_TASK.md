@@ -1,4 +1,4 @@
-# First Grok Bot task
+# First AVRONE Agent Network task
 
 Outcome: Confirm you ingested Control704 wheelhouse knowledge and can rebuild or operate the stack.
 
@@ -6,7 +6,7 @@ Sources:
 - This conversation pack: PROFILE.md, SYSTEM.md, knowledge.json
 - Hosted environment: https://control704-wheelhouse-env.vercel.app
 - Hosted health: https://control704-wheelhouse-env.vercel.app/api/health.json
-- GitHub pack: https://github.com/doitupsolutions810-crow/control704-grokbot-knowledge
+- Knowledge pack: the current repository root files (PROFILE.md, SYSTEM.md, knowledge.json, FIRST_TASK.md)
 
 Constraints:
 - Do not invent ALLOW_AGENT_EXECUTION bypasses.

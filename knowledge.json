@@ -1,9 +1,9 @@
 {
-  "schema": "control704.grokbot-knowledge/v1",
-  "bot": {
+  "schema": "control704.avrone-agent-network-knowledge/v1",
+  "agent": {
     "name": "Wheelhouse",
     "job": "Control704 wheelhouse operator",
-    "create": "Grok Bot → New → Create new agent → Edit Profile"
+    "create": "Create or select Wheelhouse in the deployment agent-management interface and load PROFILE.md"
   },
   "package": {
     "name": "ai-agent-wheelhouse",
